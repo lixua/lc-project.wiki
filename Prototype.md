@@ -1,7 +1,9 @@
-###Admin account:   admin /  admin
-###User - buyer: alice /  Alice123
+### Admin account:   admin /  admin
+
+### User - buyer: alice /  Alice123
 ###     - buyer: bob / Bob123
-###User - seller: charlie / Charlie
+
+### User - seller: charlie / Charlie
 ###     - seller: dan / Dan123
 
 Between each user:
